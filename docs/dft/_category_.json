@@ -1,0 +1,8 @@
+{
+  "label": "DFT",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "description": "Design for Test 相关设计和验证流程"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "label": "Board",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "GPU硬件板卡设计、验证和bring-up相关文档"
+  }
+}

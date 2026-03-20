@@ -1,0 +1,8 @@
+{
+  "label": "UCIe",
+  "position": 9,
+  "link": {
+    "type": "generated-index",
+    "description": "Universal Chiplet Interconnect Express 配置和验证"
+  }
+}

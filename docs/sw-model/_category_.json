@@ -1,0 +1,8 @@
+{
+  "label": "SW Model",
+  "position": 16,
+  "link": {
+    "type": "generated-index",
+    "description": "软件模型和仿真环境配置指南"
+  }
+}

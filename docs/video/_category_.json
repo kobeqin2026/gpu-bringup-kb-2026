@@ -1,0 +1,8 @@
+{
+  "label": "Video",
+  "position": 15,
+  "link": {
+    "type": "generated-index",
+    "description": "视频编解码和处理功能测试指南"
+  }
+}

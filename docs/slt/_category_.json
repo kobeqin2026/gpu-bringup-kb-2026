@@ -1,0 +1,8 @@
+{
+  "label": "SLT",
+  "position": 12,
+  "link": {
+    "type": "generated-index",
+    "description": "System Level Test 系统级测试流程和配置"
+  }
+}

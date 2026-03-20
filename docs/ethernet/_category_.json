@@ -1,0 +1,8 @@
+{
+  "label": "Ethernet",
+  "position": 10,
+  "link": {
+    "type": "generated-index",
+    "description": "以太网接口配置和网络功能测试"
+  }
+}

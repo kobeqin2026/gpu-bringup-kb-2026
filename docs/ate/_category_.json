@@ -1,0 +1,8 @@
+{
+  "label": "ATE",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Automatic Test Equipment 相关测试流程和配置"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "label": "HBM",
+  "position": 8,
+  "link": {
+    "type": "generated-index",
+    "description": "High Bandwidth Memory 配置、测试和优化指南"
+  }
+}
